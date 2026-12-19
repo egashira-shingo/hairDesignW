@@ -314,12 +314,31 @@ img {
     white-space: nowrap; /* テキストの折り返しを防ぐ */
 }
 
+.menu-note-marker {
+    color: #767676;
+}
+
+.br-sp {
+    display: none;
+}
+
+.menu-announcement {
+    margin-bottom: 20px;
+    color: #5a4b41;
+    text-align: left;
+}
+
+.menu-section td.head-spa-description {
+    white-space: normal;
+    min-width: 260px;
+}
+
 .menu-note {
     text-align: left;
     font-size: 0.9em;
     color: #777;
     margin-top: 15px;
-    white-space: nowrap;
+    white-space: normal;
 }
 
 .menu-section th {
@@ -755,6 +774,10 @@ img {
 
     .menu-note {
         white-space: normal;
+    }
+
+    .br-sp {
+        display: initial;
     }
 
 }
